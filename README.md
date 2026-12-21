@@ -2,6 +2,13 @@
 
 An [MCP (Model Context Protocol)](https://modelcontextprotocol.io) server that enables LLMs and AI agents to query and manage [Google Ads](https://developers.google.com/google-ads/api) accounts.
 
+## Optional fork extension: retail campaign operator
+
+See [retail campaign tools](docs/retail-campaign-tools.md) for the opt-in,
+experimental local-only PMax / Standard Shopping create and status operations.
+These tools are disabled by default, use a private per-account policy, and
+create PAUSED campaigns with a separately approved activation.
+
 ## Table of Contents
 
 - [Overview](#overview)
