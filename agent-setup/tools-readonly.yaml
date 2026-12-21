@@ -1,0 +1,9 @@
+# Explicit read-only namespace configuration for Google Ads MCP v0.0.7.
+# Point GOOGLE_ADS_MCP_TOOLS_CONFIG at the absolute path to this file.
+namespaces:
+  customers: true
+  search: true
+  metadata: true
+  labels: false
+  assets: false
+  criteria: false
