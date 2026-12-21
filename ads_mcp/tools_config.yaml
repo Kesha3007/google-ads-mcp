@@ -10,3 +10,5 @@ namespaces:
   labels: true
   assets: true
   criteria: true
+
+  campaigns: false
